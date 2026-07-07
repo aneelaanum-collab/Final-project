@@ -6,7 +6,7 @@ const searchBtn = document.querySelector('.searchBtn');
 const recipeContainer = document.querySelector('.recipe-Container');
 const recipeDetailsContent = document.querySelector('.recipe-details-content');
 const recipeCloseBtn = document.querySelector('.recipe-close-btn');
-
+const logo = document.querySelector('.logo');
 
 // function to get recipes
 const fetchRecipes = async (query) => {
@@ -103,3 +103,8 @@ searchBtn.addEventListener('click', (e) => {
     // Fetch recipes from API
     fetchRecipes(searchInput);
 })
+
+// Display recipes on homepage
+logo.addEventListener('click', () => {
+    fetchRecipes('a');
+});
