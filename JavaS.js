@@ -36,7 +36,7 @@ const fetchRecipes = async (query) => {
          `;
             // Create "View Recipe" button
             const button = document.createElement('button');
-            button.textContent = "view Recipe";
+            button.textContent = "View Recipe";
             recipeDiv.appendChild(button);
 
             // Add click Event to open details popup
